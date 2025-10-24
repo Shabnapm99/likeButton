@@ -8,8 +8,8 @@ body {
 }
 
 .container {
-    width: 15rem;
-    height: 28rem;
+    width: 13rem;
+    height: 25rem;
     /* background-color: rgb(72, 67, 67); */
     padding: 0.1rem;
     border: 1px solid black;
@@ -22,7 +22,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 0.6em;
+    margin: 0.6em 0 ;
     padding: 0 0.5em;
 }
 
@@ -42,16 +42,17 @@ body {
 
 .dancing-script {
     font-family: "Dancing Script", cursive;
-    font-optical-sizing: auto;
-    font-weight: 400;
+    /* font-optical-sizing: auto; */
+    font-weight: bolder;
     font-style: normal;
+    font-size:1.5em;
 }
 
 .profileName {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 1em;
+    margin-bottom: 0.2em;
     padding: 0 0.5em;
 }
 
@@ -60,6 +61,7 @@ body {
     justify-content: center;
     align-items: center;
     gap: 0.5em;
+    font-size: 0.9em;
 }
 
 .profile-pic {

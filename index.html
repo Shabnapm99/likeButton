@@ -6,10 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LikeButton</title>
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <div class="container">
+
+        <!-- Mobile head icons -->
+
         <div class="mobile-head">
             <span id="time"></span>
             <div>
@@ -35,7 +41,7 @@
         <!-- Instagram head -->
 
         <div class="instaHead">
-            <p class="dancing-script">Instagram</p>
+            <p class="dancing-script" style="margin: 0.2em 0;">Instagram</p>
             <div class="head-icons">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart"
                     viewBox="0 0 16 16">
@@ -49,11 +55,16 @@
                 </svg>
             </div>
         </div>
-        <div class="line" style="border-top:0.5px solid grey ;"></div>
+
+        <!-- divider -->
+
+        <div class="line" style="background-color: rgb(231, 228, 228);height: 1px;width: 100%;"></div>
+       
+        <!-- Profile Name and pic -->
 
         <div class="profileName">
             <div class="profile-name">
-                <img class="profile-pic" src="images/Bengal_Cat.jpg" alt="prifle">
+                <img class="profile-pic" src="images/Bengal_Cat.jpg" alt="profle">
                 <p>flowe-insta</p>
             </div>
 
@@ -102,7 +113,15 @@
                     d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
             </svg>
         </div>
+
+        <!-- divider -->
+
+        <div class="line" style="background-color: rgb(231, 228, 228);height: 1px;width: 100%;"></div>
+        
+        <!-- Footer icons -->
+
         <div class="footer-icons">
+
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
                 class="bi bi-house-door-fill" viewBox="0 0 16 16">
                 <path
@@ -136,11 +155,15 @@
                 <path fill-rule="evenodd"
                     d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1" />
             </svg>
+
         </div>
 
-
     </div>
+
+    <!-- script -->
+
     <script src="js/index.js"></script>
+
 </body>
 
 </html>
